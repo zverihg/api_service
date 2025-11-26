@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "qa_service.settings"
+python_files = "test_*.py"
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["backend"]
+
+
